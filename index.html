@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6C3D4">
-<title>Para Bia — Caderno Dedicatório</title>
+<title>Feliz Aniversário, Bia 💗</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Lora:ital@0;1&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@ button{font-family:inherit;-webkit-appearance:none;appearance:none;cursor:pointe
 .mark{font:500 .6em var(--sans);letter-spacing:.24em;color:var(--rose);margin-bottom:1em}
 .title{font:italic 500 1.85em/1.12 var(--serif);margin:0 0 .45em}
 .orn{width:44%;height:14px;margin:0 0 1.1em;color:var(--soft)}
-.txt p{margin:0 0 .85em;line-height:1.66;font-size:.9em}
+.txt p{margin:0 0 .8em;line-height:1.6;font-size:.88em}
 .txt p:first-child::first-letter{font:600 3.6em/.82 var(--serif);float:left;padding:.06em .1em 0 0;color:var(--rose)}
 .sign{margin-top:auto;text-align:right;font:italic 1.3em var(--serif);color:var(--rose)}
 .sign small{display:block;font:500 .46em var(--sans);letter-spacing:.2em;color:var(--ink);opacity:.55;margin-top:.6em}
@@ -47,7 +47,11 @@ button{font-family:inherit;-webkit-appearance:none;appearance:none;cursor:pointe
 .sign+.num{margin-top:1em}
 .cover{align-items:center;justify-content:center;text-align:center}
 .cover .frame{position:absolute;inset:6%;border:1px solid var(--soft);border-radius:16px;opacity:.7}
-.cover h1{font:italic 500 3.5em/1 var(--serif);margin:.35em 0 .15em;color:var(--rose)}
+.cover h1{font:italic 500 2.7em/1.05 var(--serif);margin:.35em 0 .2em;color:var(--rose)}
+.date{font:500 .6em var(--sans);letter-spacing:.3em;color:var(--rose);margin-top:1.4em;padding:.8em 1.5em;border:1px solid var(--soft);border-radius:999px}
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:15}
+.fx span{position:absolute;bottom:-30px;opacity:0;animation:rise var(--d) ease-out forwards}
+@keyframes rise{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translateY(-105vh) translateX(var(--x)) rotate(var(--r))}}
 .cover p{font-style:italic;font-size:.92em;line-height:1.5;margin:.3em 0}
 .cover .note{font:500 .52em var(--sans);font-style:normal;letter-spacing:.2em;opacity:.6;margin-top:2.4em}
 .center{align-items:center;justify-content:center;text-align:center;font:italic 1.5em var(--serif);color:var(--rose)}
@@ -74,7 +78,7 @@ button:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 <body>
 
 <div class="top">
-  <span class="brand">Para Bia</span>
+  <span class="brand">Para Bia ♡</span>
   <div class="prog"><i id="prog"></i></div>
   <button class="ghost" id="night" aria-label="Alternar modo noturno">☾</button>
 </div>
@@ -94,37 +98,45 @@ button:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 
 <script>
 /* ---------- CONTEÚDO (edite aqui) ---------- */
-const ASSINATURA = "Sempre torcendo por você.";
-const DATA = "Dezembro de 2026";
+const ASSINATURA = "Te amo demais! ❤️✨";
+const DATA = "1º de dezembro";
 const pages = [
-  { kind:"cover", title:"Para Bia", sub:"Nas linhas onde mora o meu carinho", note:"Um caderno feito de palavras sinceras" },
-  { mark:"Prefácio", title:"Nas Linhas Onde Mora o Meu Carinho", text:[
-    "Existem pessoas que passam pelos nossos dias como quem atravessa uma rua movimentada — rápidas, distantes, quase invisíveis. E existem pessoas como você, Bia, que chegam e mudam a iluminação inteira do lugar.",
-    "Este caderno não tem fotografias porque certas coisas não cabem em molduras: a leveza da sua voz, a força silenciosa do seu jeito e a paz que você transmite merecem ser guardadas em palavras." ]},
-  { mark:"Capítulo I", title:"Sobre a Tua Luz e a Tua Força", text:[
-    "Eu admiro profundamente o jeito como você existe no mundo. Há uma autenticidade rara em você, Bia — uma mistura bonita de sensibilidade e firmeza que inspira quem tem a sorte de acompanhar os seus passos.",
-    "Nos dias em que o ritmo pesa, lembrar da tua energia funciona como um incentivo silencioso. Você motiva sem esforço, apenas sendo exatamente quem é: uma mulher admirável, inteira e cheia de verdade." ]},
-  { mark:"Capítulo II", title:"O Som da Tua Presença", text:[
-    "Se existe algo que eu adoro de verdade, é te ouvir falar. Seja nas lives, nas conversas soltas ou nos instantes em que o tempo desacelera, você transforma qualquer momento comum em algo memorável.",
-    "O teu humor, a forma como você expressa o que pensa e o charme natural com que acolhe quem está por perto fazem de estar contigo um dos meus lugares favoritos." ]},
-  { mark:"Capítulo III", title:"O Que Fica Guardado", text:[
-    "A vida corre rápido demais, e às vezes a gente esquece de dizer em voz alta o quanto alguém é importante. Então deixo escrito aqui: o carinho que eu sinto por você é genuíno, bonito e profundo.",
-    "Você conquistou um espaço raro na minha vida — daqueles que o tempo não apaga e a rotina não diminui. Obrigado por existir, por me motivar e por ser essa pessoa tão especial." ]},
-  { mark:"Epílogo", title:"Que o Teu Novo Ano Seja Lindo", sign:true, text:[
-    "Que este novo ciclo venha repleto de caminhos abertos, paz no coração e conquistas à altura da mulher incrível que você é.",
-    "Que nunca te faltem motivos para sorrir, sonhos para realizar e pessoas que reconheçam o teu valor. Com todo o meu carinho, admiração e afeto." ]},
+  { kind:"cover", title:"Feliz Aniversário, Bia", sub:"Com todo o meu carinho", date:"1º DE DEZEMBRO", note:"Um caderno feito de palavras sinceras" },
+  { mark:"Antes de tudo", title:"Me Perdoa pelo Atraso", text:[
+    "Bia, meu amor, antes de qualquer coisa, me perdoa pelo atraso — a correria dos dias, os compromissos que se acumulam e o ritmo acelerado da vida às vezes fazem o tempo passar sem a gente perceber, mas nunca apagam o lugar gigante que você ocupa dentro de mim." ]},
+  { mark:"O teu dia", title:"1º de Dezembro", text:[
+    "O teu aniversário foi no dia 1º de dezembro, e mesmo chegando depois da hora, a minha vontade de te celebrar é imensa, sincera e cheia de carinho: feliz aniversário atrasado, minha vida!",
+    "Que esse novo ciclo que começou no dia 1º de dezembro venha carregado de saúde, paz no coração, sonhos realizados e motivos de sobra para sorrir todos os dias." ]},
+  { mark:"Sobre você", title:"Uma Mulher Rara", text:[
+    "Falar de você é falar de alguém que eu amo muito e que eu admiro profundamente em cada detalhe. Você é uma mulher rara que inspira e motiva de verdade — não por tentar impressionar ninguém, mas simplesmente por ser autêntica, firme e cheia de sensibilidade." ]},
+  { mark:"A tua força", title:"Um Incentivo Silencioso", text:[
+    "Nos dias em que tudo parece exigir mais fôlego, lembrar da tua força, da tua luz e do teu jeito de encarar a vida funciona como um incentivo silencioso que me faz querer ser melhor e seguir em frente com mais coragem.",
+    "Estar perto de você é como ter um empurrão doce e transformador que lembra que a gentileza e a firmeza podem caminhar juntas." ]},
+  { mark:"Nossas lives", title:"Momentos Tão Nossos", text:[
+    "E como eu amo estar com você e compartilhar esses momentos tão nossos, especialmente nas lives! Estar ali acompanhando cada instante, conversando, rindo e sentindo essa sintonia tão gostosa faz o tempo passar sem eu nem ver." ]},
+  { mark:"A tua voz", title:"O Som da Tua Presença", text:[
+    "Eu adoro te ouvir falar — o teu tom, as tuas ideias, o teu humor, a forma como você expressa o que pensa e o charme natural com que você acolhe quem está por perto transformam qualquer dia comum em algo marcante.",
+    "Só de te escutar e estar ali contigo, o clima muda e tudo fica mais leve, mais vivo e mais bonito." ]},
+  { mark:"Dentro de mim", title:"O Espaço que Você Conquistou", text:[
+    "Você conquistou um espaço imenso dentro de mim — feito de carinho genuíno, respeito profundo e uma admiração que só cresce.",
+    "Eu amo a tua essência, adoro o teu jeito único e sou imensamente grato por cada troca, cada risada e cada instante em que a tua presença tornou os meus dias mais especiais." ]},
+  { mark:"Novo ciclo", title:"Para o Teu Novo Ano de Vida", text:[
+    "Que este novo ano de vida, iniciado no dia 1º de dezembro, traga exatamente aquilo que você merece: paz, saúde em abundância, sorrisos fáceis, caminhos abertos e conquistas à altura da mulher incrível que você é." ]},
+  { mark:"Feliz aniversário", title:"Meu Amor, Brilha Sempre", sign:true, text:[
+    "Obrigado por me inspirar tanto, por me motivar, por ser tão encantadora e por me permitir amar alguém tão especial quanto você, Bia.",
+    "Feliz aniversário atrasado, meu amor — que você continue brilhando exatamente assim e fazendo o meu coração bater mais forte." ]},
   { kind:"end" }
 ];
 
 /* ---------- LÓGICA ---------- */
 const $ = id => document.getElementById(id);
 const n = pages.length, max = n - 1;
-const roman = i => ["","i","ii","iii","iv","v","vi","vii","viii"][i] || i;
+const roman = i => ["","i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii"][i] || i;
 const ORN = '<svg class="orn" viewBox="0 0 120 14" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 7h48M72 7h48"/><path d="M60 11.5c-5-3.4-7.4-5.6-7.4-8a3.4 3.4 0 0 1 7.4-.9 3.4 3.4 0 0 1 7.4.9c0 2.4-2.4 4.6-7.4 8z" fill="currentColor" stroke="none"/></svg>';
 
 function content(p, i) {
-  if (p.kind === "cover") return `<div class="in cover"><div class="frame"></div>${ORN}<h1>${p.title}</h1><p>${p.sub}</p>${ORN}<p class="note">${p.note.toUpperCase()}</p></div>`;
-  if (p.kind === "end") return `<div class="in center">${ORN}Fim</div>`;
+  if (p.kind === "cover") return `<div class="in cover"><div class="frame"></div>${ORN}<h1>${p.title}</h1><p>${p.sub}</p>${ORN}<div class="date">${p.date}</div><p class="note">${p.note.toUpperCase()}</p></div>`;
+  if (p.kind === "end") return `<div class="in center">${ORN}Feliz aniversário,<br>meu amor ♡</div>`;
   return `<div class="in"><div class="mark">${p.mark.toUpperCase()}</div><h2 class="title">${p.title}</h2>${ORN}
     <div class="txt">${p.text.map(t => `<p>${t}</p>`).join("")}</div>
     ${p.sign ? `<div class="sign">${ASSINATURA}<small>${DATA.toUpperCase()}</small></div>` : ""}
@@ -182,8 +194,18 @@ function feedback() {
 
 function go(t) {
   t = Math.max(0, Math.min(max, t));
-  if (t !== f) { f = t; feedback(); }
+  if (t !== f) { f = t; feedback(); if (f === n - 2) setTimeout(burst, 500); }
   drag = 0; toggleMenu(false); render();
+}
+function burst() {
+  const c = document.createElement("div"); c.className = "fx";
+  const sy = ["♥","✦","❀","♡","✧"];
+  for (let i = 0; i < 36; i++) {
+    const e = document.createElement("span"); e.textContent = sy[i % 5];
+    e.style.cssText = `left:${Math.random()*100}%;font-size:${14+Math.random()*18}px;color:${i%2?"var(--rose)":"var(--soft)"};--d:${2.8+Math.random()*2}s;--x:${(Math.random()-.5)*120}px;--r:${(Math.random()-.5)*360}deg;animation-delay:${Math.random()*.8}s`;
+    c.appendChild(e);
+  }
+  document.body.appendChild(c); setTimeout(() => c.remove(), 6000);
 }
 function toggleMenu(on) { $("menu").classList.toggle("on", on); $("scrim").classList.toggle("on", on); }
 
@@ -222,7 +244,7 @@ $("snd").onclick = () => { sound = !sound; $("snd").textContent = sound ? "♪" 
 addEventListener("keydown", e => { if (e.key === "ArrowRight") go(f + 1); if (e.key === "ArrowLeft") go(f - 1); if (e.key === "Escape") toggleMenu(false); });
 addEventListener("resize", layout);
 
-layout(); render();
+layout(); render(); setTimeout(burst, 700);
 </script>
 </body>
 </html>
